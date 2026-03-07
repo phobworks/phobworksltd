@@ -10,6 +10,11 @@ searchBtn.addEventListener('click', () => {
 
   container.innerHTML = '';
 
+  if (results.length === 0) {
+    container.innerHTML = '<p>No property found</p>';
+    return;
+  }
+
   results.forEach((property) => {
     container.innerHTML += `
     
@@ -18,7 +23,7 @@ searchBtn.addEventListener('click', () => {
       <a href="property.html?id=${property.id}" style="text-decoration:none;color:inherit;">
 
         <div class="props__images">
-          <img src="${property.src}">
+          <img src="${property.images[0]}">
         </div>
 
         <div class="props__ad">
