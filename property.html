@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/fontawesome/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="#" />
+    <link rel="icon" href="./images/realty-unify-icon.png" />
+
+    <script src="./js/property.js" defer></script>
+    <script src="./js/property-details.js" defer></script>
+    <title>EHO Properties</title>
+  </head>
+
+  <body>
+    <header class="overlay header__section-others">
+      <nav>
+        <div class="nav__container container__lg">
+          <a href="index.html" class="nav__logo"><img src="./images/realty-unify-logo.png" alt="" /></a>
+          <ul class="nav__links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <!-- <li><a href="#">About us</a></li> -->
+          </ul>
+          <ul class="nav__btn btn__white">
+            <a href="services.html">Try now</a>
+          </ul>
+          <button class="nav__toggle-btn" id="nav__toggle-open"><i class="fa-solid fa-bars"></i></button>
+          <button class="nav__toggle-btn" id="nav__toggle-close"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+      </nav>
+
+      <!-- ====== Banner Section Starts ====== -->
+      <div class="banner__o">
+        <div class="banner__link">
+          <p><a href="index.html">Home</a></p>
+          <p>/Services</p>
+        </div>
+        <div class="banner__o-text">
+          <h1>Property - EHO Properties</h1>
+        </div>
+      </div>
+      <!-- ====== Banner Section Ends ====== -->
+    </header>
+    <!-- ====== Header Section Ends ====== -->
+    <div class="container property__details">
+      <!-- PROPERTY GALLERY -->
+      <div class="property__gallery">
+        <div class="gallery__main">
+          <button class="slider__btn prev" id="prevBtn">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+
+          <img id="mainImage" />
+
+          <button class="slider__btn next" id="nextBtn">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+
+        <div class="property__thumbs" id="thumbnails"></div>
+      </div>
+
+      <!-- PROPERTY INFO -->
+      <div class="property__content">
+        <h1 id="propertyTitle"></h1>
+
+        <p class="property__address" id="propertyAddress"></p>
+
+        <h2 class="property__price" id="propertyPrice"></h2>
+
+        <div class="property__features">
+          <span><i class="fa-solid fa-bed"></i> <span id="beds"></span></span>
+
+          <span><i class="fa-solid fa-bath"></i> <span id="baths"></span></span>
+
+          <span><i class="fa-solid fa-ruler-combined"></i> <span id="area"></span></span>
+        </div>
+
+        <p class="property__desc" id="propertyDescription"></p>
+
+        <a id="whatsappBtn" class="whatsapp__btn" target="_blank"> <i class="fa-brands fa-whatsapp"></i> Schedule Inspection </a>
+      </div>
+    </div>
+
+    <!-- ======= Footer Section Starts ========= -->
+    <footer class="footer__section">
+      <div class="footer__container container">
+        <div class="footer__card">
+          <a href=""><img src="./images/realty-unify-blue2.png" alt="" /></a>
+          <p class="short__text">
+            EHO Properties is a Nigerian property firm committed to delivering high-quality, and value-driven property solutions. We combine market insight,
+            professional expertise, and efficient execution to create real estate assets that meet residential, commercial, and investment needs.
+          </p>
+          <div class="footer__icons">
+            <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+            <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+            <a href=""><i class="fa-brands fa-instagram"></i></a>
+            <a href=""><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href=""><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer__card">
+          <h5>Product</h5>
+          <ul>
+            <li><a href="">Features</a></li>
+            <li><a href="">Pricing</a></li>
+            <li><a href="">Case study</a></li>
+            <li><a href="">Reviews</a></li>
+            <li><a href="">Pricing</a></li>
+          </ul>
+        </div>
+        <div class="footer__card">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="">About</a></li>
+            <li><a href="">Contact us</a></li>
+            <li><a href="">Careers</a></li>
+            <li><a href="">Culture</a></li>
+            <li><a href="">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer__card">
+          <h5>Support</h5>
+          <ul>
+            <li><a href="">Getting started</a></li>
+            <li><a href="">Help center</a></li>
+            <li><a href="">Server status</a></li>
+            <li><a href="">Report a bug</a></li>
+            <li><a href="">Chat support</a></li>
+          </ul>
+        </div>
+        <div class="footer__card">
+          <h5>Contact us</h5>
+          <div class="footer__note">
+            <p><i class="fa-regular fa-envelope"></i>ehoproperties@gmail.com</p>
+            <p><i class="fa-solid fa-phone"></i>234 810 115 0718</p>
+            <p><i class="fa-solid fa-location-dot"></i>No. 10A Chief David Nna Layout, Artillery, Rumuogba, Port Harcourt, Rivers State, Nigeria</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer__copyright container">
+        <span><i class="fa-regular fa-copyright"></i> Copyright 2026 @ Eho Properties. All rights reserved | Design by <a href="#">phobworks</a> </span>
+      </div>
+    </footer>
+    <!-- <script type="module" src="./js/property.js"></script> -->
+    <script src="./js/main.js" defer></script>
+  </body>
+</html>

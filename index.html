@@ -1,382 +1,311 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./css/styles.css">
-    <link rel="stylesheet" href="./css/fontawesome/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="#">
-    <link rel="icon" href="./images/realty-unify-icon.png">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/fontawesome/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="#" />
+    <link rel="icon" href="./images/realty-unify-icon.png" />
+    <script src="./js/property.js" defer></script>
+    <script src="./js/main.js" defer></script>
+    <script src="./js/search.js" defer></script>
     <title>EHO Properties</title>
-</head>
+  </head>
 
-<body>
+  <body>
     <header class="overlay header__section">
-        <nav>
-            <div class="nav__container container__lg">
-                <a href="index.html" class="nav__logo"><img src="./images/realty-unify-logo.png" alt=""></a>
-                <ul class="nav__links">
-                    <li><a href="properties.html">Rent</a></li>
-                    <li><a href="properties.html">Buy</a></li>
-                    <li><a href="properties.html">Sell</a></li>
-                    <li><a href="#">About us</a></li>
-                </ul>
-                <ul class="nav__btn btn__white">
-                    <a href="#">Try now</a>
-                </ul>
-                <button class="nav__toggle-btn" id="nav__toggle-open"><i class="fa-solid fa-bars"></i></button>
-                <button class="nav__toggle-btn" id="nav__toggle-close"><i class="fa-solid fa-xmark"></i></button>
-            </div>
-        </nav>
+      <nav>
+        <div class="nav__container container__lg">
+          <a href="index.html" class="nav__logo"><img src="./images/realty-unify-logo.png" alt="" /></a>
+          <ul class="nav__links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <!-- <li><a href="#">About us</a></li> -->
+          </ul>
+          <ul class="nav__btn btn__white">
+            <a href="services.html">Try now</a>
+          </ul>
+          <button class="nav__toggle-btn" id="nav__toggle-open"><i class="fa-solid fa-bars"></i></button>
+          <button class="nav__toggle-btn" id="nav__toggle-close"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+      </nav>
 
-        <!-- ====== Banner Section Starts ====== -->
-        <div class="banner__section container__lg">
-            <h1>Secure Real Estate Investments Built on Trust & Value</h1>
-            <!-- <h1>Home Is Simple</h1> -->
-            <div class="banner__text">
-                <p>EHO Properties is a Nigerian property firm committed to delivering high-quality, and value-driven property solutions.</p>
-            </div>
-
-            <div class="banner__user">
-                <div class="user__image">
-                    <img src="./images/user1.jpg" alt="">
-                    <img src="./images/user2.jpg" alt="">
-                    <img src="./images/user3.jpg" alt="">
-                    <img src="./images/user4.jpg" alt="">
-                </div>
-                <div class="user__amount">
-                    <p>100+</p>
-                    <p>Happy Clients</p>
-                </div>
-            </div>
-
-            <!-- Call to action buttons -->
-             <div class="cta__buttons">
-                <div class="cta__left btn__white">
-                    <a href="#">Explore Properties</a>
-                </div>
-                <div class="cta__right btn__blue">
-                    <a href="#">Book a Consultation</a>
-                </div>
-             </div>
+      <!-- ====== Banner Section Starts ====== -->
+      <div class="banner__section container__lg">
+        <h1>Secure Real Estate Investments Built on Trust & Value</h1>
+        <!-- <h1>Home Is Simple</h1> -->
+        <div class="banner__text">
+          <p>EHO Properties is a Nigerian property firm committed to delivering high-quality, and value-driven property solutions.</p>
         </div>
 
+        <div class="banner__user">
+          <div class="user__image">
+            <img src="./images/user1.jpg" alt="" />
+            <img src="./images/user2.jpg" alt="" />
+            <img src="./images/user3.jpg" alt="" />
+            <img src="./images/user4.jpg" alt="" />
+          </div>
+          <div class="user__amount">
+            <p>100+</p>
+            <p>Happy Clients</p>
+          </div>
+        </div>
 
-        <!-- ====== Banner Section Ends ====== -->
+        <!-- Call to action buttons -->
+        <div class="cta__buttons">
+          <div class="cta__left btn__white">
+            <a href="services.html">Explore Properties</a>
+          </div>
+          <div class="cta__right btn__blue">
+            <a href="contact.html">Book a Consultation</a>
+          </div>
+        </div>
+      </div>
 
+      <!-- ====== Banner Section Ends ====== -->
     </header>
-
-    <!-- ======= Search Section Starts ======== -->
-
-    <!-- <section class="search__section ">
-        <div class="search__menu container">
-
-            <label for="country">Country
-                <select class="search__listing" name="country" id="">
-                    <option value="nigeria">Nigeria</option>
-                </select>
-            </label>
-
-
-            <label for="state">State
-                <input type="text" name="state" placeholder="Enter State">
-            </label>
-
-            <label for="location">Location
-                <input type="text" name="location" placeholder="Enter Location">
-            </label>
-
-            <label for="listing">Buy/Rent
-                <select class="search__listing" name="listing" id="">
-                    <option value="buy">Buy</option>
-                    <option value="rent">Rent</option>
-                </select>
-            </label>
-
-            <button class="search__menu-btn"><i class="fa-solid fa-magnifying-glass"></i>Search</button>
-
-        </div>
-    </section> -->
-    <!-- ======= Search Section Ends ======== -->
 
     <!-- ======= Most Viewed Section Starts ======== -->
     <section class="most__viewed-section">
-        <div class="viewed__container container">
-
-            <div class="view__text">
-                <h2>Most Viewed</h2>
-                <p>Discover a range of vacation homes nation wild. Book securely and get expert customer support for a
-                    stress-free stay.</p>
-            </div>
-
-            <div class="viewed__properties">
-                <div class="viewed__props">
-                    <div class="props__images">
-                        <img src="./images/prop-6.png" alt="">
-                    </div>
-                    <div class="props__ad">
-                        <div class="prop__location">
-                            <p>123 drive, Lekki, Lagos State, Nigeria</p>
-                            <p></p>
-                        </div>
-                        <div class="props__details">
-                            <h6><i class="fa-solid fa-couch"></i>2</h6>
-                            <h6><i class="fa-solid fa-bath"></i>3</h6>
-                        </div>
-                    </div>
-                    <div class="props__value">
-                        <h3>Ocean Breeze Villa</h3>
-                        <h3>&#8358 19,000,000.00</h3>
-                    </div>
-                </div>
-                <div class="viewed__props">
-                    <div class="props__images">
-                        <img src="./images/prop-7.png" alt="">
-                    </div>
-                    <div class="props__ad">
-                        <div class="prop__location">
-                            <p>123 GRA, Port Harcourt, Rivers State, Nigeria</p>
-                            <p></p>
-                        </div>
-                        <div class="props__details">
-                            <h6><i class="fa-solid fa-couch"></i>3</h6>
-                            <h6><i class="fa-solid fa-bath"></i>4</h6>
-                        </div>
-
-                    </div>
-                    <div class="props__value">
-                        <h3>Jackson House</h3>
-                        <h3>&#8358 30,000,000.00</h3>
-                    </div>
-
-                </div>
-                <div class="viewed__props">
-                    <div class="props__images">
-                        <img src="images/prop-8.png" alt="">
-                    </div>
-                    <div class="props__ad">
-                        <div class="prop__location">
-                            <p>7 Peace Avenue, Port Harcourt, Rivers State, Nigeria</p>
-                            <p></p>
-                        </div>
-                        <div class="props__details">
-                            <h6><i class="fa-solid fa-couch"></i>2</h6>
-                            <h6><i class="fa-solid fa-bath"></i>3</h6>
-                        </div>
-
-                    </div>
-                    <div class="props__value">
-                        <h3>Michael Cottage</h3>
-                        <h3>&#8358 20,000,000.00</h3>
-                    </div>
-
-                </div>
-            </div>
-            <div class="props__pagination">
-                <i class="fa-solid fa-circle"></i>
-                <i class="fa-solid fa-circle active"></i>
-                <i class="fa-solid fa-circle"></i>
-            </div>
+      <div class="viewed__container container">
+        <div class="view__text">
+          <h2>Latest Properties</h2>
+          <p>Discover a range of vacation homes nation wild. Book securely and get expert customer support for a stress-free stay.</p>
         </div>
+
+        <div class="property__search">
+          <input type="text" id="propertySearch" placeholder="Search properties by title, address or description" />
+          <button id="searchBtn">Search</button>
+        </div>
+
+        <div class="viewed__properties" id="propertiesContainer"></div>
+        <div class="load__more">
+          <button id="loadMoreBtn btn__blue">Load More</button>
+        </div>
+
+        <!-- <div class="props__pagination">
+          <i class="fa-solid fa-circle"></i>
+          <i class="fa-solid fa-circle active"></i>
+          <i class="fa-solid fa-circle"></i>
+        </div> -->
+      </div>
     </section>
     <!-- ======= Most Viewed Section Ends ======== -->
 
     <!-- ======= Content 1 Section Starts ======== -->
     <section class="content1__section">
-        <div class="content1__container container">
-            <div class="content1__img">
-                <img src="./images/prop-4.jpg" alt="">
-            </div>
-            <div class="content1__content">
-                <h2>Who We Are</h2>
-                <p>EHO Properties is driven by a clear understanding of Nigeria's evolving property firm, particularly within the South-South & South- East regions. </p>
-                <p>Our operations emphasize transparent processes, and long-term value creation. </p>
-                <p>From concept and development to sales and ongoing management...</p>
-                <div class="content1__btn btn__blue">
-                    <a class="btn__blue" href="#">Explore More</a>
-                </div>
-            </div>
+      <div class="content1__container container">
+        <div class="content1__img">
+          <img src="./images/prop-3.jpg" alt="" />
         </div>
+        <div class="content1__content">
+          <h2>Who We Are</h2>
+          <p>
+            EHO Properties is driven by a clear understanding of Nigeria's evolving property firm, particularly within the South-South & South- East regions.
+          </p>
+          <p>Our operations emphasize transparent processes, and long-term value creation.</p>
+          <p>From concept and development to sales and ongoing management...</p>
+          <div class="content1__btn btn__blue">
+            <a class="btn__blue" href="about.html">Explore More</a>
+          </div>
+        </div>
+      </div>
     </section>
     <!-- ======= Content 1 Section Ends ======== -->
 
     <!-- ======= Content 2 Section Starts ======== -->
     <section class="content2__section">
-        <div class="content2__container container">
-            <div class="content2__top">
-                <h2>Our Work In 3 Steps</h2>
-                <p>Explore a wide range of properties based on your preferences and needs.</p>
-            </div>
-            <div class="content2__body">
-                <div class="content2__card">
-                    <i class="fa-solid fa-house"></i>
-                    <h3>Research phase</h3>
-                    <p>Work with our expert agents to negotiate and finalize the best deal.</p>
-                </div>
-                <div class="content2__card">
-                    <i class="fa-solid fa-handshake"></i>
-                    <h3>Close the deal</h3>
-                    <p>Receive the keys to your new home with ease and confidence.
-                    </p>
-                </div>
-                <div class="content2__card">
-                    <i class="fa-solid fa-key"></i>
-                    <h3>Key delivery</h3>
-                    <p>Our simple key delivery system makes checking in to your vacation rental a breeze.</p>
-                </div>
-            </div>
+      <div class="content2__container container">
+        <div class="content2__top">
+          <h2>Our Work In 3 Steps</h2>
+          <p>Explore a wide range of properties based on your preferences and needs.</p>
         </div>
+        <div class="content2__body">
+          <div class="content2__card">
+            <i class="fa-solid fa-house"></i>
+            <h3>Research phase</h3>
+            <p>Work with our expert agents to negotiate and finalize the best deal.</p>
+          </div>
+          <div class="content2__card">
+            <i class="fa-solid fa-handshake"></i>
+            <h3>Close the deal</h3>
+            <p>Receive the keys to your new home with ease and confidence.</p>
+          </div>
+          <div class="content2__card">
+            <i class="fa-solid fa-key"></i>
+            <h3>Key delivery</h3>
+            <p>Our simple key delivery system makes checking in to your vacation rental a breeze.</p>
+          </div>
+        </div>
+      </div>
     </section>
     <!-- ======= Content 2 Section Ends ======== -->
 
     <!-- ======= Content 3 Section Starts ======== -->
     <section class="content3__section">
-        <div class="content3__container container">
-            <div class="content3__left">
-                <h2>Get the house in trust by working with our agents</h2>
-                <div class="content3__cards">
-                    <i class="fa-solid fa-user-tie"></i>
-                    <div class="list__content">
-                         <p>Our experience spans a range of property assets, including:</p>
-                    <ul>
-                        <li>Income-generating rental properties</li>
-                        <li>Commercial and mixed-use real estate</li>
-                    </ul>
-                    </div>
-                   
-                </div>
-                <div class="content3__cards">
-                    <i class="fa-solid fa-tags"></i>
-                    <p>Each project is executed with a focus on quality, market demand, and long-term asset performance.</p>
-                </div>
+      <div class="content3__container container">
+        <div class="content3__left">
+          <h2>Get the house in trust by working with our agents</h2>
+          <div class="content3__cards">
+            <i class="fa-solid fa-user-tie"></i>
+            <div class="list__content">
+              <p>Our experience spans a range of property assets, including:</p>
+              <ul>
+                <li>Income-generating rental properties</li>
+                <li>Commercial and mixed-use real estate</li>
+              </ul>
             </div>
-            <div class="content3__right">
-                <div class="content3__card">
-                    <div class="viewed__props content3__rotate">
-                        <div class="props__images">
-                            <img src="images/prop-3.jpg" alt="">
-                        </div>
-                        <div class="props__ad">
-                            <div class="prop__location">
-                                <p>7 Peace Avenue, Port Harcourt, Rivers State, Nigeria</p>
-                                <p></p>
-                            </div>
-                            <div class="props__details">
-                                <h6><i class="fa-solid fa-couch"></i>2</h6>
-                                <h6><i class="fa-solid fa-bath"></i>3</h6>
-                            </div>
-
-                        </div>
-                        <div class="props__value">
-                            <h3>Michael Cottage</h3>
-                            <h3>&#8358 20,000,000.00</h3>
-                        </div>
-                    </div>
-
+          </div>
+          <div class="content3__cards">
+            <i class="fa-solid fa-tags"></i>
+            <p>Each project is executed with a focus on quality, market demand, and long-term asset performance.</p>
+          </div>
+        </div>
+        <div class="content3__right">
+          <div class="content3__card">
+            <div class="viewed__props content3__rotate">
+              <div class="props__images">
+                <img src="images/prop-3.jpg" alt="" />
+              </div>
+              <div class="props__ad">
+                <div class="prop__location">
+                  <p>7 Peace Avenue, Port Harcourt, Rivers State, Nigeria</p>
+                  <p></p>
                 </div>
-                <div class="content3__img">
-                    <img src="./images/content3-image.png" alt="">
+                <div class="props__details">
+                  <h6><i class="fa-solid fa-couch"></i>2</h6>
+                  <h6><i class="fa-solid fa-bath"></i>3</h6>
                 </div>
+              </div>
+              <div class="props__value">
+                <h3>Federal Mogul</h3>
+                <h3>&#835; 160,000,000.00</h3>
+              </div>
             </div>
+          </div>
+          <div class="content3__img">
+            <img src="./images/content3-image.png" alt="" />
+          </div>
         </div>
-        </div>
+      </div>
     </section>
 
     <!-- ======= Content 3 Section Ends ======== -->
 
+    <!-- ======= content 3.5 section Starts ======= -->
+    <section class="content35__section">
+      <div class="content35__container1">
+        <h2>Why Choose EHO Properties Limited</h2>
+      </div>
+
+      <div class="content35__container container">
+        <div class="container35__card">
+          <p>In-depth understanding of the Rivers and Imo States property market</p>
+        </div>
+        <div class="container35__card">
+          <p>Quality-focused development and service delivery</p>
+        </div>
+        <div class="container35__card">
+          <p>Transparent, client-centered processes</p>
+        </div>
+        <div class="container35__card">
+          <p>Strong professional and technical support network</p>
+        </div>
+        <div class="container35__card">
+          <p>Commitment to long-term value creation</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= content 3.5 section Ends ======= -->
+
     <!-- ======= Content 4 Section Starts ======== -->
     <section class="content4__section">
-        <div class="content4__container container">
-            <img src="./images/discover-img2.jpg" alt="">
-            <div class="content4__form">
-                <h2>Stay up to date</h2>
-                <p>Stay informed with the latest property listings, market trends, and real estate news. Sign up for our
-                    newsletter and never miss an update.</p>
-                <form action="">
-                    <input type="email" name="email" id="" placeholder="Enter Your Email">
-                    <button class="btn__blue">subscribe</button>
-                </form>
-            </div>
+      <div class="content4__container container">
+        <img src="./images/discover-img2.jpg" alt="" />
+        <div class="content4__form">
+          <h2>Stay up to date</h2>
+          <p>Stay informed with the latest property listings, market trends, and real estate news. Sign up for our newsletter and never miss an update.</p>
+          <form action="">
+            <input type="email" name="email" id="" placeholder="Enter Your Email" />
+            <button class="btn__blue">subscribe</button>
+          </form>
         </div>
+      </div>
     </section>
 
     <!-- ======= Content 4 Section Ends ======== -->
 
     <!-- ======= Footer Section Starts ========= -->
     <footer class="footer__section">
-        <div class="footer__container container">
-            <div class="footer__card">
-                <a href=""><img src="./images/realty-unify-blue2.png" alt=""></a>
-                <p class="short__text">Realty Unify is committed to connecting buyers, sellers, and renters with their
-                    ideal properties. Our
-                    platform offers a seamless experience for long-term and short-term leases, sales, and purchases.
-                    With a user-friendly interface and a vast database of listings, we make it easy for you to find
-                    exactly what you're looking for. Our mission is to simplify the real estate process and help you
-                    make informed decisions with confidence.
-
-
-                </p>
-                <div class="footer__icons">
-                    <a href=""><i class="fa-brands fa-facebook-f"></i></a>
-                    <a href=""><i class="fa-brands fa-x-twitter"></i></a>
-                    <a href=""><i class="fa-brands fa-instagram"></i></a>
-                    <a href=""><i class="fa-brands fa-linkedin-in"></i></a>
-                    <a href=""><i class="fa-brands fa-youtube"></i></a>
-                </div>
-            </div>
-            <div class="footer__card">
-                <h5>Product</h5>
-                <ul>
-                    <li><a href="">Features</a></li>
-                    <li><a href="">Pricing</a></li>
-                    <li><a href="">Case study</a></li>
-                    <li><a href="">Reviews</a></li>
-                    <li><a href="">Pricing</a></li>
-                </ul>
-            </div>
-            <div class="footer__card">
-                <h5>Company</h5>
-                <ul>
-                    <li><a href="">About</a></li>
-                    <li><a href="">Contact us</a></li>
-                    <li><a href="">Careers</a></li>
-                    <li><a href="">Culture</a></li>
-                    <li><a href="">Blog</a></li>
-                </ul>
-            </div>
-            <div class="footer__card">
-                <h5>Support</h5>
-                <ul>
-                    <li><a href="">Getting started</a></li>
-                    <li><a href="">Help center</a></li>
-                    <li><a href="">Server status</a></li>
-                    <li><a href="">Report a bug</a></li>
-                    <li><a href="">Chat support</a></li>
-                </ul>
-            </div>
-            <div class="footer__card">
-                <h5>Contact us</h5>
-                <div class="footer__note">
-                    <p><i class="fa-regular fa-envelope"></i>contactus@realtyunify.com</p>
-                    <p><i class="fa-solid fa-phone"></i>000-000-000-00</p>
-                    <p><i class="fa-solid fa-location-dot"></i>Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    </p>
-                </div>
-            </div>
+      <div class="footer__container container">
+        <div class="footer__card">
+          <a href=""><img src="./images/realty-unify-blue2.png" alt="" /></a>
+          <p class="short__text">
+            EHO Properties is a Nigerian property firm committed to delivering high-quality, and value-driven property solutions. We combine market insight,
+            professional expertise, and efficient execution to create real estate assets that meet residential, commercial, and investment needs.
+          </p>
+          <div class="footer__icons">
+            <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+            <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+            <a href=""><i class="fa-brands fa-instagram"></i></a>
+            <a href=""><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href=""><i class="fa-brands fa-youtube"></i></a>
+          </div>
         </div>
-        <div class="footer__copyright container">
-            <span><i class="fa-regular fa-copyright"></i> Copyright 2026 @ Eho Properties. All rights reserved |
-                Design
-                by <a href="#">phobworks</a> </span>
+        <div class="footer__card">
+          <h5>Product</h5>
+          <ul>
+            <li><a href="#propertiesContainer">Features</a></li>
+            <!-- <li><a href="">Pricing</a></li> -->
+            <!-- <li><a href="">Case study</a></li> -->
+            <!-- <li><a href="">Reviews</a></li> -->
+            <!-- <li><a href="">Pricing</a></li> -->
+          </ul>
         </div>
+        <div class="footer__card">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+            <!-- <li><a href="">Culture</a></li> -->
+            <!-- <li><a href="">Blog</a></li> -->
+          </ul>
+        </div>
+        <div class="footer__card">
+          <h5>Support</h5>
+          <ul>
+            <!-- <li><a href="">Getting started</a></li> -->
+            <li><a href="contact.html">Help center</a></li>
+            <!-- <li><a href="">Server status</a></li> -->
+            <li><a href="contact.html">Report a bug</a></li>
+            <li>
+              <a href="https://wa.me/2348101150718" target="_blank"> <i class="fa-brands fa-whatsapp"></i> Chat Support </a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__card">
+          <h5>Contact us</h5>
+          <div class="footer__note">
+            <p><i class="fa-regular fa-envelope"></i>ehoproperties@gmail.com</p>
+            <p><i class="fa-solid fa-phone"></i>234 810 115 0718</p>
+            <p><i class="fa-solid fa-location-dot"></i>No. 10A Chief David Nna Layout, Artillery, Rumuogba, Port Harcourt, Rivers State, Nigeria</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer__copyright container">
+        <span><i class="fa-regular fa-copyright"></i> Copyright 2026 @ Eho Properties. All rights reserved | Design by <a href="#">phobworks</a> </span>
+      </div>
     </footer>
-
-
-    <script src="./js/main.js"></script>
-</body>
-
+    <a href="https://wa.me/2348101150718?text=Hello%20I%20am%20interested%20in%20a%20property" class="whatsapp-float" target="_blank">
+      <i class="fa-brands fa-whatsapp"></i>
+      <span class="whatsapp-text">Chat with us</span>
+    </a>
+  </body>
 </html>

@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/fontawesome/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="#" />
+    <link rel="icon" href="./images/realty-unify-icon.png" />
+    <script src="./js/property.js" defer></script>
+    <script src="./js/main.js" defer></script>
+    <script src="./js/search.js" defer></script>
+    <title>EHO Properties</title>
+  </head>
+  <body>
+    <header class="overlay header__section">
+      <nav>
+        <div class="nav__container container__lg">
+          <a href="index.html" class="nav__logo"><img src="./images/realty-unify-logo.png" alt="" /></a>
+          <ul class="nav__links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <!-- <li><a href="#">About us</a></li> -->
+          </ul>
+          <ul class="nav__btn btn__white">
+            <a href="services.html">Try now</a>
+          </ul>
+          <button class="nav__toggle-btn" id="nav__toggle-open"><i class="fa-solid fa-bars"></i></button>
+          <button class="nav__toggle-btn" id="nav__toggle-close"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+      </nav>
+
+      <!-- ====== Banner Section Starts ====== -->
+      <div class="banner__section container__lg">
+        <h1>Secure Real Estate Investments Built on Trust & Value</h1>
+        <!-- <h1>Home Is Simple</h1> -->
+        <div class="banner__text">
+          <p>EHO Properties is a Nigerian property firm committed to delivering high-quality, and value-driven property solutions.</p>
+        </div>
+
+        <div class="banner__user">
+          <div class="user__image">
+            <img src="./images/user1.jpg" alt="" />
+            <img src="./images/user2.jpg" alt="" />
+            <img src="./images/user3.jpg" alt="" />
+            <img src="./images/user4.jpg" alt="" />
+          </div>
+          <div class="user__amount">
+            <p>100+</p>
+            <p>Happy Clients</p>
+          </div>
+        </div>
+
+        <!-- Call to action buttons -->
+        <div class="cta__buttons">
+          <div class="cta__left btn__white">
+            <a href="services.html">Explore Properties</a>
+          </div>
+          <div class="cta__right btn__blue">
+            <a href="contact.html">Book a Consultation</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ====== Banner Section Ends ====== -->
+    </header>
+    <!-- ======= Most Viewed Section Starts ======== -->
+    <section class="most__viewed-section">
+      <div class="viewed__container container">
+        <div class="property__search">
+          <input type="text" id="propertySearch" placeholder="Search properties by title, address or description" />
+          <button id="searchBtn">Search</button>
+        </div>
+
+        <div class="view__text">
+          <h2>Latest Properties</h2>
+          <p>Discover a range of vacation homes nation wild. Book securely and get expert customer support for a stress-free stay.</p>
+        </div>
+
+        <div class="viewed__properties" id="propertiesContainer"></div>
+        <div class="load__more">
+          <button id="loadMoreBtn">Load More</button>
+        </div>
+        <div class="props__pagination">
+          <i class="fa-solid fa-circle"></i>
+          <i class="fa-solid fa-circle active"></i>
+          <i class="fa-solid fa-circle"></i>
+        </div>
+      </div>
+    </section>
+    <!-- ======= Most Viewed Section Ends ======== -->
+    <!-- ======= Content 1 Section Starts ======== -->
+    <section class="content1__section">
+      <div class="content1__container container">
+        <div class="content1__img">
+          <img src="./images/prop-3.jpg" alt="" />
+        </div>
+        <div class="content1__content">
+          <h2>Who We Are</h2>
+          <p>
+            EHO Properties is driven by a clear understanding of Nigeria's evolving property firm, particularly within the South-South & South- East regions.
+          </p>
+          <p>Our operations emphasize transparent processes, and long-term value creation.</p>
+          <p>From concept and development to sales and ongoing management...</p>
+          <div class="content1__btn btn__blue">
+            <a class="btn__blue" href="about.html">Explore More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ======= Content 1 Section Ends ======== -->
+    <!-- ======= Content 2 Section Starts ======== -->
+    <section class="content2__section">
+      <div class="content2__container container">
+        <div class="content2__top">
+          <h2>Our Work In 3 Steps</h2>
+          <p>Explore a wide range of properties based on your preferences and needs.</p>
+        </div>
+        <div class="content2__body">
+          <div class="content2__card">
+            <i class="fa-solid fa-house"></i>
+            <h3>Research phase</h3>
+            <p>Work with our expert agents to negotiate and finalize the best deal.</p>
+          </div>
+          <div class="content2__card">
+            <i class="fa-solid fa-handshake"></i>
+            <h3>Close the deal</h3>
+            <p>Receive the keys to your new home with ease and confidence.</p>
+          </div>
+          <div class="content2__card">
+            <i class="fa-solid fa-key"></i>
+            <h3>Key delivery</h3>
+            <p>Our simple key delivery system makes checking in to your vacation rental a breeze.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ======= Content 2 Section Ends ======== -->
+    <!-- ======= Content 3 Section Starts ======== -->
+    <section class="content3__section">
+      <div class="content3__container container">
+        <div class="content3__left">
+          <h2>Get the house in trust by working with our agents</h2>
+          <div class="content3__cards">
+            <i class="fa-solid fa-user-tie"></i>
+            <div class="list__content">
+              <p>Our experience spans a range of property assets, including:</p>
+              <ul>
+                <li>Income-generating rental properties</li>
+                <li>Commercial and mixed-use real estate</li>
+              </ul>
+            </div>
+          </div>
+          <div class="content3__cards">
+            <i class="fa-solid fa-tags"></i>
+            <p>Each project is executed with a focus on quality, market demand, and long-term asset performance.</p>
+          </div>
+        </div>
+        <div class="content3__right">
+          <div class="content3__card">
+            <div class="viewed__props content3__rotate">
+              <div class="props__images">
+                <img src="images/prop-3.jpg" alt="" />
+              </div>
+              <div class="props__ad">
+                <div class="prop__location">
+                  <p>7 Peace Avenue, Port Harcourt, Rivers State, Nigeria</p>
+                  <p></p>
+                </div>
+                <div class="props__details">
+                  <h6><i class="fa-solid fa-couch"></i>2</h6>
+                  <h6><i class="fa-solid fa-bath"></i>3</h6>
+                </div>
+              </div>
+              <div class="props__value">
+                <h3>Federal Mogul</h3>
+                <h3>&#8358; 160,000,000.00</h3>
+              </div>
+            </div>
+          </div>
+          <div class="content3__img">
+            <img src="./images/content3-image.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Content 3 Section Ends ======== -->
+  </body>
+</html>
